@@ -1,0 +1,46 @@
+================================================================================
+                    OcBox Sitemap - LICENSE AGREEMENT
+================================================================================
+
+Copyright (c) 2025, OcBox Team (https://ocbox.com.ua)
+All rights reserved.
+
+
+TERMS OF USE
+--------------------------------------------------------------------------------
+
+This module is provided FREE for use.
+
+PERMITTED:
+  + Use the module on unlimited number of websites
+  + Use in commercial projects
+  + Use for your own needs
+
+PROHIBITED:
+  - Sell the module or its parts
+  - Distribute the module for money
+  - Modify the source code of the module
+  - Remove authorship information
+  - Claim the module as your own development
+
+
+DISCLAIMER OF WARRANTIES
+--------------------------------------------------------------------------------
+
+THE MODULE IS PROVIDED "AS IS", WITHOUT ANY WARRANTIES, EXPRESS OR IMPLIED.
+
+The authors are not responsible for any damages arising from 
+the use of this module.
+
+
+CONTACTS
+--------------------------------------------------------------------------------
+
+OcBox Team - Professional OpenCart Solutions
+With assistance of Magister Yoda
+
+Website:  https://ocbox.com.ua
+Forum:    https://opencartforum.com/profile/28634-ocbox/
+Telegram: https://t.me/godfatheryoda
+
+================================================================================
